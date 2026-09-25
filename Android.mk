@@ -390,9 +390,9 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_CFLAGS := -Dmain=minizip_main -D__ANDROID__ -DIOAPI_NO_64
 LOCAL_C_INCLUDES := external/zlib
 LOCAL_SRC_FILES := \
-    ../../external/zlib/src/contrib/minizip/ioapi.c \
-    ../../external/zlib/src/contrib/minizip/minizip.c \
-    ../../external/zlib/src/contrib/minizip/zip.c
+    ../../external/zlib/contrib/minizip/ioapi.c \
+    ../../external/zlib/contrib/minizip/minizip.c \
+    ../../external/zlib/contrib/minizip/zip.c
 include $(BUILD_STATIC_LIBRARY)
 
 # Miniunz static library
@@ -402,9 +402,9 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_CFLAGS := -Dmain=miniunz_main -D__ANDROID__ -DIOAPI_NO_64
 LOCAL_C_INCLUDES := external/zlib
 LOCAL_SRC_FILES := \
-    ../../external/zlib/src/contrib/minizip/ioapi.c \
-    ../../external/zlib/src/contrib/minizip/miniunz.c \
-    ../../external/zlib/src/contrib/minizip/unzip.c
+    ../../external/zlib/contrib/minizip/ioapi.c \
+    ../../external/zlib/contrib/minizip/miniunz.c \
+    ../../external/zlib/contrib/minizip/unzip.c
 include $(BUILD_STATIC_LIBRARY)
 
 # Reboot static library
